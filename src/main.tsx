@@ -1,13 +1,13 @@
-import { StrictMode, lazy, Suspense, useState, useEffect, useRef, Component, type ReactNode, type ComponentType } from 'react'
+import { StrictMode, lazy, Suspense, useState, useEffect, useRef, type ReactNode, type ComponentType } from 'react'
 import { hydrateRoot, createRoot } from 'react-dom/client'
 import { BrowserRouter, Routes, Route, useLocation, Link } from 'react-router-dom'
 import { Analytics } from '@vercel/analytics/react'
 import './index.css'
-import App from './App.tsx'
+import portfolio from './portfolio.html?raw'
+import './portfolio.css'
 import GlobalNav from './GlobalNav.tsx'
 import { articleRegistry } from './articles/registry'
 
-const FloatingChat = lazy(() => import('./FloatingChat'))
 const OpsDashboard = lazy(() => import('./ops/OpsDashboard'))
 const PrivacyPolicy = lazy(() => import('./PrivacyPolicy'))
 
@@ -15,12 +15,6 @@ const PrivacyPolicy = lazy(() => import('./PrivacyPolicy'))
 const articleComponents: Record<string, React.LazyExoticComponent<ComponentType>> = {}
 for (const article of articleRegistry) {
   articleComponents[article.id] = lazy(article.component)
-}
-
-class ChatErrorBoundary extends Component<{ children: ReactNode }, { hasError: boolean }> {
-  state = { hasError: false }
-  static getDerivedStateFromError() { return { hasError: true } }
-  render() { return this.state.hasError ? null : this.props.children }
 }
 
 /** Reset scroll + fade-in on route change */
@@ -61,22 +55,6 @@ function PageTransition({ children }: { children: ReactNode }) {
     <div key={pathname} style={hasNavigated ? { animation: 'page-fade-in 0.25s ease-out' } : undefined}>
       {children}
     </div>
-  )
-}
-
-function GlobalChat() {
-  const { pathname } = useLocation()
-  const [hydrated, setHydrated] = useState(false)
-  useEffect(() => setHydrated(true), [])
-
-  if (!hydrated || pathname.startsWith('/ops')) return null
-
-  return (
-    <ChatErrorBoundary>
-      <Suspense fallback={null}>
-        <FloatingChat lang="en" />
-      </Suspense>
-    </ChatErrorBoundary>
   )
 }
 
@@ -142,7 +120,7 @@ const app = (
       <PageTransition>
         <Suspense fallback={null}>
           <Routes>
-            <Route path="/" element={<App />} />
+            <Route path="/" element={<div className="rik-portfolio" dangerouslySetInnerHTML={{ __html: portfolio }} />} />
             <Route path="/ops" element={<OpsDashboard />} />
             <Route path="/privacy" element={<PrivacyPolicy lang="en" />} />
             {articleRegistry.map((article) => {
@@ -159,7 +137,6 @@ const app = (
           </Routes>
         </Suspense>
       </PageTransition>
-      <GlobalChat />
       <Analytics />
     </BrowserRouter>
   </StrictMode>
