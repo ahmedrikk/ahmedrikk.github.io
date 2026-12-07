@@ -34,10 +34,10 @@ export const articleRegistry: ArticleConfig[] = [
   {
     id: 'pixel-pulse',
     slug: 'pixel-pulse',
-    title: 'A Serverless AI Pipeline for Gaming News',
+    title: 'Talus: A Serverless AI Pipeline for Gaming News',
     seo: {
-      title: 'Pixel Pulse: Serverless AI Pipeline for Gaming News | RIK',
-      description: 'Case study: full-stack AI gaming news aggregator with React, Groq LLM, and Supabase Edge Functions.',
+      title: 'Talus (Pixel Pulse): AI Gaming News Product | RIK',
+      description: 'Case study on Talus (formerly Pixel Pulse), an independent AI gaming news product created and built by Ahmed Bin Athar with React, Groq LLM, and Supabase.',
     },
     type: 'case-study',
     component: () => import('../PixelPulse'),

@@ -152,6 +152,20 @@
 .rik-portfolio .rik-note p { max-width: 70ch; }
 .rik-nav, .rik-footer { flex-wrap: wrap; }
 .rik-portfolio :is(section, article, details) { scroll-margin-top: 20px; }
+.rik-reels { align-items: stretch; }
+.rik-reel-card {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(20px, 2.5vw, 30px);
+  background: #221f1a;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.rik-portfolio .rik-reel-card .small-label { min-height: 0; margin-top: 0; margin-bottom: 10px; }
+.rik-portfolio .rik-reel-card h3 { margin-top: 0; }
+.rik-portfolio .rik-reel-card p { margin-top: 10px; margin-bottom: 14px; }
+.rik-portfolio .rik-reel-card .rik-link { margin-top: auto; }
+.rik-portfolio .rik-meta-note { margin-top: 18px; font-size: 14px; color: var(--muted); }
 @media (max-width: 760px) {
   .rik-portfolio .rik-section-heading { align-items: start; flex-direction: column; }
   .rik-nav > div { gap: 0 19px; }

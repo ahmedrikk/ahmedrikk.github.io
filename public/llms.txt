@@ -13,7 +13,13 @@ Chicago filmmaker, creative producer and content strategist. Contact ahmedrikk@g
 - Music video · 2021 · 3:56 Pride Flag Color Theory / Khona Tha Each shift in the pride flag’s spectrum marks an emotional change. The video received a SWIFF honorable mention in 2023 and selections at Indus Film Festival, ZCOMS, Cinephilia Flair and First-Time Filmmaker Sessions. Watch on YouTube
 - Brand visual / fashion film Fashion Film — Apparels I worked as director of photography on this fashion film. View on Vimeo
 - Visual experiment Vans — Experimental Fashion Film An independent fashion film exploring the visual personality of Vans footwear. View on Vimeo
-- Your browser does not support embedded video. Open the school film . Institutional storytelling / education Catalyst Maria + Circle Rock An earlier look at school life across the two Catalyst campuses in Chicago. View on Google Drive
+- Institutional storytelling / education Catalyst Maria + Circle Rock An earlier look at school life across the two Catalyst campuses in Chicago. View on Google Drive
+
+## The Uncultured Philosopher
+- Short-form video essay series written, directed and published by Ahmed Bin Athar on Instagram (@theunculturedphilosopher in collaboration with @absurdrikk). Organic Instagram play counts recorded December 7, 2026.
+- Cultural commentary · 1,913 views Meesha Shafi and justice Examines the online celebration around Meesha Shafi’s defamation ruling while the sexual harassment case she filed in 2018 remains unresolved before Pakistan’s Supreme Court eight years later. https://www.instagram.com/theunculturedphilosopher/reel/DWuSY3_jSjA/
+- Science & philosophy · 1,776 views Artemis / Pale Blue Dot Connects the first crewed lunar mission in 53 years to Voyager 1’s 1990 Pale Blue Dot photograph and Carl Sagan’s reflection on human scale from 3.7 billion miles away. https://www.instagram.com/theunculturedphilosopher/reel/DWsTBw7DQmP/
+- Sociology & digital life · 1,311 views Goffman and performance Revisits Erving Goffman’s 1959 front-stage and back-stage framework in a life split across Instagram, TikTok, Claude and Gemini, asking which space still counts as backstage. https://www.instagram.com/theunculturedphilosopher/reel/DXF6iUpDVsC/
 
 ## Stage & stories
 - Just Ten Minutes Stage · Chicago, 2025 It’s Rayyan’s wedding day. His sherwani is hanging in the bedroom, his fiancé is calling, and he’s still waiting to find out who in his family will turn up. I wrote, produced and directed the play in English and Urdu. It runs in real time in one room and placed second in Mandi Theater’s 2025 ten-minute play competition.
@@ -23,21 +29,16 @@ Chicago filmmaker, creative producer and content strategist. Contact ahmedrikk@g
 - Bulleyah Feature screenplay · In development Fleeing a group of bullies, Murad takes shelter at a shrine. A dervish introduces him to the poetry of Bulleh Shah. Back home, the young man has to live with a father whose idea of manhood leaves little room for him. The 117-page screenplay draws on Sufi poetry and South Asian queer history. I developed its nonlinear structure over three revisions.
 - Scenes from a Love Story Screenplay · Draft Kabir gets home from work to a messy apartment. Rumi is still playing a video game. What starts as an argument about one unfinished task becomes a question of how long two people can keep feeling alone together.
 - Raahi Screenplay · Draft Walking home at night, Asim types “I love you,” holds his thumb over Send and locks his phone. The walk continues with the message still waiting.
-- Karachi and Mumbai Untitled story · In development Best friends Raiyan and Amar fall in love before their families move them to Karachi and Mumbai. They have to work out how to hold on to each other across the distance, even as they struggle to talk about the relationship at home.
-- A family history Untitled historical drama · In development Under martial law in 1980s Pakistan, a student activist starts questioning the heroic stories his family tells about his grandfather. The trail leads back to Jallianwala Bagh in 1919.
-- The Halloween car wash Untitled horror short · Concept Drivers pay to be scared at a Halloween car wash. By the time someone really needs help, everyone in line has learned to laugh at the sight of blood.
 
 ## Marketing & editorial
 - My Otaku World I led SEO and content strategy. Organic traffic grew 40% and page views rose 30%. I managed more than 2,000 content assets and redesigned the workflow to increase publishing output by 30%. Read the case study
-- Talus I built Talus, formerly Pixel Pulse, with React, TypeScript, Supabase and Groq. I connected 11+ RSS feeds and wrote the editorial rules for its AI-assisted summaries, including how to summarize a review without giving away the verdict. Read the case study
+- Talus Talus, formerly Pixel Pulse, is my own AI-assisted gaming news product. I created, designed and built it end to end with React, TypeScript, Supabase and Groq, connecting 11+ RSS feeds and writing the editorial rules for its summaries, including how to cover a review without giving away the verdict. Read the case study · Open Talus
 - Cotton Connection I developed email, social and web promotions that increased traffic 20% and contributed to 15% sales growth. See the marketing work
-- The Uncultured Philosopher I write, direct and publish short videos about politics, philosophy, culture and civic life. I publish the series on its own Instagram account in collaboration with my personal account. Watch the series · My Instagram
 
 ## Technology & research
 - Conversational study app QuranAI I used the Claude API and vector retrieval to bring relevant passages into a conversation about the Qur’an. Read the case study · Open QuranAI
 - Image processing SAR image research I contributed to research on removing speckle noise from radar imagery, including A Study of SAR Despeckling Methods at iCoMET 2018. I also worked on encoding aerial video with Python and OpenCV. See publications ↓
 - Production workflow · October 2026 Community Garden Teaser I configured a four-node Runway workflow to separate scene descriptions from motion prompts across Gen-4 Image and Video. I saved the workflow as a private template. It hasn’t been rendered.
-- Game development Ludo Battle Party I built a browser game where players scan a QR code to join a shared board and use their phones as controllers. I tested the mobile controls with emulated phones.
 
 ## Experience
 - Jul 2018–present Independent / freelance Director and Creative Producer I handle scripts, budgets, crew, cinematography, editing, color and sound. My work includes Chicago Public Schools, Catalyst Maria and an HIV documentary in Pakistan.

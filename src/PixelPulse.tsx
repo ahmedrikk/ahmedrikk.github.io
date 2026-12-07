@@ -16,25 +16,36 @@ export default function PixelPulse() {
       <header className="max-w-3xl mb-16">
         <div className="flex items-center gap-2 mb-4">
           <span className="px-3 py-1 rounded-full bg-success/10 text-success text-xs font-medium border border-success/30">
-            Live
+            Creator &amp; Owner · Live Product
           </span>
         </div>
         <h1 className="text-4xl md:text-5xl font-display font-bold text-foreground mb-4 tracking-tight">
-          A Serverless AI Pipeline for Gaming News
+          Talus: A Serverless AI Pipeline for Gaming News
         </h1>
         <p className="text-xl text-muted-foreground">
-          React + Groq LLM + Supabase Edge Functions
+          My independent AI gaming news product (formerly Pixel Pulse) · React + Groq LLM + Supabase Edge Functions
         </p>
-        <a
-          href="https://github.com/ahmedrikk"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 mt-6 px-5 py-2.5 rounded-xl bg-gradient-theme-r text-white font-medium hover:opacity-90 transition-opacity"
-        >
-          <Zap className="w-4 h-4" />
-          View code on GitHub
-          <ExternalLink className="w-3.5 h-3.5" />
-        </a>
+        <div className="flex flex-wrap items-center gap-3 mt-6">
+          <a
+            href="https://pixel-pulse-roan.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-theme-r text-white font-medium hover:opacity-90 transition-opacity"
+          >
+            <Zap className="w-4 h-4" />
+            Open Talus live
+            <ExternalLink className="w-3.5 h-3.5" />
+          </a>
+          <a
+            href="https://github.com/ahmedrikk"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-card border border-border text-foreground font-medium hover:border-gold/30 transition-colors"
+          >
+            View code on GitHub
+            <ExternalLink className="w-3.5 h-3.5" />
+          </a>
+        </div>
       </header>
 
       <div className="max-w-3xl space-y-16">
@@ -52,9 +63,7 @@ export default function PixelPulse() {
                 with no context).
               </p>
               <p>
-                The challenge was building a pipeline that could ingest from 11+ sources, understand
-                what matters, and deliver concise, readable summaries at speed — without requiring
-                a team of writers working around the clock.
+                I created, designed, and built Talus (formerly Pixel Pulse) as my own independent product: a pipeline that ingests from 11+ sources, understands what matters, and delivers concise, readable summaries under strict editorial rules without requiring a team of writers working around the clock.
               </p>
             </div>
           </section>
@@ -146,7 +155,7 @@ export default function PixelPulse() {
 
       <div className="max-w-3xl mt-20 pt-10 border-t border-border">
         <p className="text-sm text-muted-foreground">
-          Built by Ahmed Bin Athar (RIK). Code on{' '}
+          Talus (formerly Pixel Pulse) was created, built, and is owned by Ahmed Bin Athar (RIK). Code on{' '}
           <a href="https://github.com/ahmedrikk" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-gold transition-colors">
             GitHub
           </a>
