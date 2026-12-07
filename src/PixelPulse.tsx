@@ -37,7 +37,7 @@ export default function PixelPulse() {
             <ExternalLink className="w-3.5 h-3.5" />
           </a>
           <a
-            href="https://github.com/ahmedrikk"
+            href="https://github.com/ahmedrikk/pixel-pulse"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-card border border-border text-foreground font-medium hover:border-gold/30 transition-colors"
@@ -156,7 +156,7 @@ export default function PixelPulse() {
       <div className="max-w-3xl mt-20 pt-10 border-t border-border">
         <p className="text-sm text-muted-foreground">
           Talus (formerly Pixel Pulse) was created, built, and is owned by Ahmed Bin Athar (RIK). Code on{' '}
-          <a href="https://github.com/ahmedrikk" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-gold transition-colors">
+          <a href="https://github.com/ahmedrikk/pixel-pulse" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-gold transition-colors">
             GitHub
           </a>
         </p>

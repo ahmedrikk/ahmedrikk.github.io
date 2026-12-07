@@ -32,8 +32,8 @@ export const articleRegistry: ArticleConfig[] = [
     component: () => import('../QuranAI'),
   },
   {
-    id: 'pixel-pulse',
-    slug: 'pixel-pulse',
+    id: 'talus',
+    slug: 'talus',
     title: 'Talus: A Serverless AI Pipeline for Gaming News',
     seo: {
       title: 'Talus (Pixel Pulse): AI Gaming News Product | RIK',
