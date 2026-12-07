@@ -97,7 +97,7 @@ export default function OtakuWorldGrowth() {
               </div>
               <div className="p-5 rounded-2xl bg-card border border-border text-center">
                 <div className="text-3xl font-display font-bold text-gold mb-1">30%</div>
-                <div className="text-sm text-muted-foreground">Engagement increase MoM</div>
+                <div className="text-sm text-muted-foreground">Page-view growth</div>
               </div>
               <div className="p-5 rounded-2xl bg-card border border-border text-center">
                 <div className="text-3xl font-display font-bold text-gold mb-1">30%</div>

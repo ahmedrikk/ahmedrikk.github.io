@@ -45,10 +45,10 @@ export const articleRegistry: ArticleConfig[] = [
   {
     id: 'mann-ki-hastam',
     slug: 'mann-ki-hastam',
-    title: 'What 15 Festival Selections Actually Looks Like',
+    title: 'Mann Ki Hastam (Who Am I)',
     seo: {
-      title: 'Mann Ki Hastam: 15+ Festival Selections | RIK',
-      description: 'Case study: making a surrealist film about identity with almost nothing. 15+ international festival selections.',
+      title: 'Mann Ki Hastam (Who Am I) | RIK',
+      description: 'A 2021 experimental short about religious and cultural identity.',
     },
     type: 'case-study',
     component: () => import('../MannKiHastam'),
@@ -59,7 +59,7 @@ export const articleRegistry: ArticleConfig[] = [
     title: '40% Traffic Growth Through Content Systems',
     seo: {
       title: 'Otaku World: 40% Traffic Growth Through Content Systems | RIK',
-      description: 'Case study: how systematic operations beat individual heroics. 40% traffic, 30% engagement, 30% output — all without new headcount.',
+      description: 'Case study: how systematic operations beat individual heroics. 40% traffic, 30% page-view growth, 30% output — all without new headcount.',
     },
     type: 'case-study',
     component: () => import('../OtakuWorldGrowth'),

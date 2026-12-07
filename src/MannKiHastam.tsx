@@ -16,11 +16,11 @@ export default function MannKiHastam() {
       <header className="max-w-3xl mb-16">
         <div className="flex items-center gap-2 mb-4">
           <span className="px-3 py-1 rounded-full bg-gold/10 text-gold text-xs font-medium border border-gold/20">
-            Award-Winning Film
+            Experimental short · 2021 · 6:01
           </span>
         </div>
         <h1 className="text-4xl md:text-5xl font-display font-bold text-foreground mb-4 tracking-tight">
-          What 15 Festival Selections Actually Looks Like
+          Mann Ki Hastam (Who Am I)
         </h1>
         <p className="text-xl text-muted-foreground">
           Making a surrealist film about identity with almost nothing
@@ -36,6 +36,14 @@ export default function MannKiHastam() {
           <ExternalLink className="w-3.5 h-3.5" />
         </a>
       </header>
+      <iframe
+        title="Play Mann Ki Hastam"
+        className="aspect-video w-full max-w-3xl mb-12 rounded-lg"
+        src="https://www.youtube-nocookie.com/embed/lCIYJGsT94E?playsinline=1&amp;origin=https%3A%2F%2Fahmedrikk.github.io"
+        referrerPolicy="strict-origin-when-cross-origin"
+        allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+        allowFullScreen
+      />
 
       <div className="max-w-3xl space-y-16">
         <AnimatedSection>
@@ -48,9 +56,7 @@ export default function MannKiHastam() {
               <p>
                 Mann Ki Hastam is a surrealist experimental short film about identity — specifically,
                 the experience of navigating multiple, sometimes contradictory identities in a world
-                that demands you choose one. The title translates roughly to "I am what my heart is,"
-                a line from classical Urdu poetry that captures the film's central tension between
-                external labels and internal truth.
+                that demands you choose one. The question in the title, “Who am I?”, returns throughout the film.
               </p>
               <p>
                 The film was shot with minimal equipment: a DSLR, two lenses, and available light.
@@ -109,8 +115,7 @@ export default function MannKiHastam() {
                 communication — matters as much as the film itself.
               </p>
               <p>
-                15+ selections later, the film was broadcast on Can 9 TV with 3 repeat airings and has
-                accumulated over 120,000 views across platforms.
+                Mann Ki Hastam received international festival selections. Across my film portfolio, the work has earned 15+ selections and 120K+ views.
               </p>
             </div>
           </section>

@@ -107,3 +107,69 @@
 @media (max-width: 600px) {
   .rik-text-grid { grid-template-columns: 1fr; }
 }
+
+/* Keep player proportions and reading order consistent across the film gallery. */
+.rik-portfolio .rik-hero { padding-block: clamp(28px, 4vw, 60px); align-items: center; }
+.rik-portfolio .rik-portrait {
+  display: block;
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 50% 40%;
+  margin-bottom: 16px;
+  outline: 1px solid rgb(255 255 255 / .14);
+  outline-offset: -1px;
+}
+.rik-portfolio :is(.rik-link, .text-link, .rik-text-grid a, .rik-films p a) { text-decoration: underline; }
+.rik-portfolio :is(.text-link, .small-label) { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; }
+.rik-portfolio .small-label { color: var(--accent); margin-top: 6px; }
+.rik-portfolio .rik-films h3 { margin-top: 0; }
+.rik-films:not(.rik-commissioned) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.rik-commissioned { border-top: 1px solid var(--line); padding-top: 38px; }
+.rik-scripts { border-bottom: 1px solid var(--line); }
+.rik-scripts details { border-top: 1px solid var(--line); }
+.rik-scripts summary {
+  cursor: pointer;
+  display: grid;
+  grid-template-columns: 1.35fr 1fr auto;
+  gap: 18px;
+  padding: 21px 0;
+  align-items: center;
+  list-style: none;
+}
+.rik-scripts summary::-webkit-details-marker { display: none; }
+.rik-scripts summary strong { font: 400 clamp(25px, 2.7vw, 40px)/1.12 Georgia, serif; letter-spacing: -.035em; }
+.rik-scripts summary span { font-size: 15px; color: var(--muted); }
+.rik-scripts summary::after { content: '+'; font-size: 28px; color: var(--accent); line-height: 1; }
+.rik-scripts details[open] summary::after { content: '−'; }
+.rik-scripts summary:hover strong, .rik-scripts details[open] summary strong { color: var(--accent); }
+.rik-scripts details p { max-width: 72ch; margin-bottom: 14px; }
+.rik-scripts details p:last-child { margin-bottom: 28px; }
+.rik-portfolio .rik-section-heading { align-items: end; }
+.rik-portfolio .rik-section-heading p { max-width: 40ch; }
+.rik-portfolio .rik-timeline h3 { overflow-wrap: anywhere; }
+.rik-portfolio .rik-note p { max-width: 70ch; }
+.rik-nav, .rik-footer { flex-wrap: wrap; }
+.rik-portfolio :is(section, article, details) { scroll-margin-top: 20px; }
+@media (max-width: 760px) {
+  .rik-portfolio .rik-section-heading { align-items: start; flex-direction: column; }
+  .rik-nav > div { gap: 0 19px; }
+  .rik-nav { padding-block: 8px; }
+  .rik-portfolio .rik-hero { grid-template-columns: 1fr; gap: 18px; position: relative; }
+  .rik-hero .rik-portrait { position: absolute; top: 74px; right: 0; width: 18vw; height: 18vw; max-width: 90px; max-height: 90px; }
+  .rik-scripts summary { grid-template-columns: 1fr auto; gap: 8px; }
+  .rik-scripts summary::after { grid-column: 2; grid-row: 1 / 3; }
+  .rik-scripts summary span { grid-column: 1; }
+  .rik-films:not(.rik-commissioned) { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 540px) {
+  .rik-nav { align-items: flex-start; flex-wrap: nowrap; gap: 18px; }
+  .rik-nav > div { display: grid; grid-template-columns: auto auto auto; column-gap: 14px; }
+  .rik-nav > div a { font-size: 13px; }
+  .rik-hero h1 { font-size: clamp(45px, 13.8vw, 70px); }
+}
+@media (max-width: 370px) {
+  .rik-nav > div { grid-template-columns: auto auto; }
+  .rik-hero .rik-portrait { top: 86px; }
+}
